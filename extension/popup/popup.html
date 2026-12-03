@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CleanSafari</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <div class="brand"><span class="shield">◆</span><span>CleanSafari</span></div>
+    <p class="eyebrow">BROWSE WITH LESS NOISE</p>
+    <h1>Your web.<br><span>Less clutter.</span></h1>
+    <section class="status">
+      <div><span class="dot" id="statusDot"></span><strong id="statusText">Checking protection…</strong></div>
+      <label class="switch">
+        <input id="toggle" type="checkbox" aria-label="Toggle ad blocking">
+        <span class="slider"></span>
+      </label>
+    </section>
+    <p class="hint" id="hint">Protection applies to supported Safari requests.</p>
+    <footer>Private by design · No browsing history collected</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
