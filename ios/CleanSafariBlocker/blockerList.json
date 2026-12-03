@@ -1,0 +1,14 @@
+[
+  { "trigger": { "url-filter": ".*", "if-domain": ["doubleclick.net", "www.doubleclick.net"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["googlesyndication.com", "pagead2.googlesyndication.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["googleadservices.com", "www.googleadservices.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["adnxs.com", "secure.adnxs.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["adform.net", "track.adform.net"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["adroll.com", "d.adroll.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["taboola.com", "trc.taboola.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["outbrain.com", "widgets.outbrain.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["criteo.com", "static.criteo.net"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["scorecardresearch.com", "sb.scorecardresearch.com"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["adsrvr.org", "match.adsrvr.org"] }, "action": { "type": "block" } },
+  { "trigger": { "url-filter": ".*", "if-domain": ["advertising.com", "atwola.com"] }, "action": { "type": "block" } }
+]
