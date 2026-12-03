@@ -1,0 +1,28 @@
+name: Build CleanSafari iOS
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios-build.yml"
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate Xcode project
+        working-directory: ios
+        run: xcodegen generate
+      - name: Build for iOS Simulator
+        working-directory: ios
+        run: xcodebuild -project CleanSafari.xcodeproj -scheme CleanSafari -sdk iphonesimulator -configuration Debug -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+      - name: Upload simulator build
+        uses: actions/upload-artifact@v4
+        with:
+          name: CleanSafari-iOS-Simulator
+          path: ios/build/Build/Products/Debug-iphonesimulator/
+          if-no-files-found: error
