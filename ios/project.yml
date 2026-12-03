@@ -1,0 +1,38 @@
+name: CleanSafari
+options:
+  bundleIdPrefix: com.cleansafari
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  CleanSafari:
+    type: application
+    platform: iOS
+    sources:
+      - path: CleanSafari
+    dependencies:
+      - target: CleanSafariBlocker
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cleansafari.app
+        INFOPLIST_KEY_CFBundleDisplayName: CleanSafari
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+  CleanSafariBlocker:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: CleanSafariBlocker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cleansafari.app.blocker
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: CleanSafari Blocker
+        INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier: com.apple.Safari.content-blocker
+        INFOPLIST_KEY_NSExtension_NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).RequestHandler"
+        APPLICATION_EXTENSION_API_ONLY: YES
