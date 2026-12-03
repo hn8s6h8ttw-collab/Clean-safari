@@ -58,7 +58,7 @@
     "priority": 1,
     "action": { "type": "block" },
     "condition": {
-      "urlFilter": "|| taboola.com^",
+      "urlFilter": "||taboola.com^",
       "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame"]
     }
   },
